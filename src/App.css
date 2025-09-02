@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: monospace;
+  font-weight: 700;
+}
+
+.body {
+  width: 100vw;
+  height: 100vh;
+  padding: 25px 25px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.todo-left {
+  width: 500px;
+  height: auto;
+  background-color: whitesmoke;
+  padding: 20px;
+  border: 1px solid black;
+}
+
+.todo-right {
+  width: 500px;
+  height: auto;
+  background-color: whitesmoke;
+  padding: 20px;
+  border: 1px solid black;
+}
+
+.app.light {
+  background-color: #f9f9f9;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+.app.dark {
+  background-color: #222;
+  color: #f9f9f9;
+  transition: background 0.3s, color 0.3s;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
